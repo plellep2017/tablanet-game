@@ -1,0 +1,6 @@
+{
+  "name": "Tablanet",
+  "description": "A single-player vs. AI Romanian Tablanet / Bastra card game on a classic green felt table, built in a single self-contained index.html file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
